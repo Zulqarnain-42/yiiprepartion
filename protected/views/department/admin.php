@@ -2,15 +2,6 @@
 /* @var $this DepartmentController */
 /* @var $model Department */
 
-$this->breadcrumbs=array(
-	'Departments'=>array('index'),
-	'Manage',
-);
-
-$this->menu=array(
-	array('label'=>'List Department', 'url'=>array('index')),
-	array('label'=>'Create Department', 'url'=>array('create')),
-);
 
 Yii::app()->clientScript->registerScript('search', "
 $('.search-button').click(function(){

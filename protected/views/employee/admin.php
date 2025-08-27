@@ -2,15 +2,6 @@
 /* @var $this EmployeeController */
 /* @var $model Employee */
 
-$this->breadcrumbs=array(
-	'Employees'=>array('index'),
-	'Manage',
-);
-
-$this->menu=array(
-	array('label'=>'List Employee', 'url'=>array('index')),
-	array('label'=>'Create Employee', 'url'=>array('create')),
-);
 
 Yii::app()->clientScript->registerScript('search', "
 $('.search-button').click(function(){

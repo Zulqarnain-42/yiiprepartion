@@ -2,15 +2,6 @@
 /* @var $this BrandsController */
 /* @var $model Brands */
 
-$this->breadcrumbs=array(
-	'Brands'=>array('index'),
-	'Manage',
-);
-
-$this->menu=array(
-	array('label'=>'List Brands', 'url'=>array('index')),
-	array('label'=>'Create Brands', 'url'=>array('create')),
-);
 
 Yii::app()->clientScript->registerScript('search', "
 $('.search-button').click(function(){

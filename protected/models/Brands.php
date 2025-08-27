@@ -37,17 +37,6 @@ class Brands extends CActiveRecord
 	}
 
 	/**
-	 * @return array relational rules.
-	 */
-	public function relations()
-	{
-		// NOTE: you may need to adjust the relation name and the related
-		// class name for the relations automatically generated below.
-		return array(
-		);
-	}
-
-	/**
 	 * @return array customized attribute labels (name=>label)
 	 */
 	public function attributeLabels()
@@ -58,6 +47,13 @@ class Brands extends CActiveRecord
 			'description' => 'Description'
 		);
 	}
+
+	public function relations()
+    {
+        return array(
+        	'products' => array(self::HAS_MANY, 'Product', 'brandid'),
+        );
+    }
 
 	/**
 	 * Retrieves a list of models based on the current search/filter conditions.

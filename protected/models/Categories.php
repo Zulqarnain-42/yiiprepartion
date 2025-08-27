@@ -49,6 +49,13 @@ class Categories extends CActiveRecord
 		);
 	}
 
+	public function relations()
+    {
+        return array(
+        	'products' => array(self::HAS_MANY, 'Product', 'categoryid'),
+        );
+    }
+
 	/**
 	 * Retrieves a list of models based on the current search/filter conditions.
 	 *

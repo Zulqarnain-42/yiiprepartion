@@ -100,6 +100,28 @@ class SiteController extends Controller
 		$this->render('login',array('model'=>$model));
 	}
 
+	
+	public function actionRegister() {
+    	$model = new Users;
+
+    	if (isset($_POST['Users'])) {
+        	$model->attributes = $_POST['Users'];
+
+        	// Hash the raw password (assuming form input name is 'password')
+        	$model->password_hash = password_hash($model->password, PASSWORD_BCRYPT);
+
+        	if ($model->save()) {
+            	Yii::app()->user->setFlash('message', 'Registration successful. You can now log in.');
+            	$this->redirect(array('login'));
+        	} else {
+            	Yii::app()->user->setFlash('error', 'Registration failed. Please try again.');
+        	}
+    	}
+
+    	$this->render('register', array('model' => $model));
+	}
+
+	
 	/**
 	 * Logs out the current user and redirect to homepage.
 	 */

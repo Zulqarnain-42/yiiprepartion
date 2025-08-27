@@ -2,15 +2,6 @@
 /* @var $this CategoriesController */
 /* @var $model Categories */
 
-$this->breadcrumbs=array(
-	'Categories'=>array('index'),
-	'Manage',
-);
-
-$this->menu=array(
-	array('label'=>'List Categories', 'url'=>array('index')),
-	array('label'=>'Create Categories', 'url'=>array('create')),
-);
 
 Yii::app()->clientScript->registerScript('search', "
 $('.search-button').click(function(){
