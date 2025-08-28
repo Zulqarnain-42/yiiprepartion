@@ -2348,3 +2348,1804 @@ REQUEST_URI=/index.php?r=roles/update&id=5
 in E:\testing\protected\views\roles\_form.php (40)
 in E:\testing\protected\views\roles\update.php (5)
 in E:\testing\protected\controllers\RolesController.php (152)
+2025/08/28 08:02:03 [error] [php] include(Role.php): failed to open stream: No such file or directory (C:\yii-1.1.18\framework\YiiBase.php:432)
+Stack trace:
+#0 E:\testing\protected\controllers\UsersController.php(63): spl_autoload_call()
+#1 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): UsersController->actionCreate()
+#2 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#3 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): UsersController->runAction()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CAccessControlFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): UsersController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): UsersController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): UsersController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CWebApplication->run()
+REQUEST_URI=/index.php?r=users/create
+in E:\testing\protected\controllers\UsersController.php (63)
+in E:\testing\index.php (13)
+2025/08/28 08:05:18 [error] [php] include(Role.php): failed to open stream: No such file or directory (C:\yii-1.1.18\framework\YiiBase.php:432)
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(397): spl_autoload_call()
+#1 C:\yii-1.1.18\framework\db\ar\CActiveFinder.php(182): model()
+#2 C:\yii-1.1.18\framework\db\ar\CActiveFinder.php(231): CActiveFinder->getModel()
+#3 C:\yii-1.1.18\framework\db\ar\CActiveFinder.php(48): CActiveFinder->buildJoinTree()
+#4 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(915): CActiveFinder->__construct()
+#5 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(282): Users->getActiveFinder()
+#6 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(143): Users->getRelated()
+#7 C:\yii-1.1.18\framework\web\helpers\CHtml.php(2747): Users->__get()
+#8 C:\yii-1.1.18\framework\web\helpers\CHtml.php(1994): resolveValue()
+#9 C:\yii-1.1.18\framework\web\widgets\CActiveForm.php(914): activeDropDownList()
+#10 E:\testing\protected\views\users\_form.php(43): CActiveForm->dropDownList()
+#11 C:\yii-1.1.18\framework\web\CBaseController.php(126): require()
+#12 C:\yii-1.1.18\framework\web\CBaseController.php(95): UsersController->renderInternal()
+#13 C:\yii-1.1.18\framework\web\CController.php(872): UsersController->renderFile()
+#14 E:\testing\protected\views\users\create.php(5): UsersController->renderPartial()
+#15 C:\yii-1.1.18\framework\web\CBaseController.php(126): require()
+#16 C:\yii-1.1.18\framework\web\CBaseController.php(95): UsersController->renderInternal()
+#17 C:\yii-1.1.18\framework\web\CController.php(872): UsersController->renderFile()
+#18 C:\yii-1.1.18\framework\web\CController.php(785): UsersController->renderPartial()
+#19 E:\testing\protected\controllers\UsersController.php(77): UsersController->render()
+#20 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): UsersController->actionCreate()
+#21 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#22 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): UsersController->runAction()
+#23 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#24 C:\yii-1.1.18\framework\web\CController.php(1148): CAccessControlFilter->filter()
+#25 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): UsersController->filterAccessControl()
+#26 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#27 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#28 C:\yii-1.1.18\framework\web\CController.php(265): UsersController->runActionWithFilters()
+#29 C:\yii-1.1.18\framework\web\CWebApplication.php(282): UsersController->run()
+#30 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#31 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#32 E:\testing\index.php(13): CWebApplication->run()
+REQUEST_URI=/index.php?r=users/create
+in E:\testing\protected\views\users\_form.php (43)
+in E:\testing\protected\views\users\create.php (5)
+in E:\testing\protected\controllers\UsersController.php (77)
+2025/08/28 08:05:45 [error] [exception.CException] CException: Property "Users.roles" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(145): CComponent->__get()
+#1 C:\yii-1.1.18\framework\web\helpers\CHtml.php(2747): CActiveRecord->__get()
+#2 C:\yii-1.1.18\framework\web\helpers\CHtml.php(1994): CHtml::resolveValue()
+#3 C:\yii-1.1.18\framework\web\widgets\CActiveForm.php(914): CHtml::activeDropDownList()
+#4 E:\testing\protected\views\users\_form.php(43): CActiveForm->dropDownList()
+#5 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#6 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#7 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#8 E:\testing\protected\views\users\create.php(5): CController->renderPartial()
+#9 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#10 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#11 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#12 C:\yii-1.1.18\framework\web\CController.php(785): CController->renderPartial()
+#13 E:\testing\protected\controllers\UsersController.php(77): CController->render()
+#14 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): UsersController->actionCreate()
+#15 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#16 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#17 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#18 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#19 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#20 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#21 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#22 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#23 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#24 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#25 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#26 E:\testing\index.php(13): CApplication->run()
+#27 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:05:59 [error] [exception.CException] CException: Property "Users.roleList" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(145): CComponent->__get()
+#1 C:\yii-1.1.18\framework\web\helpers\CHtml.php(2747): CActiveRecord->__get()
+#2 C:\yii-1.1.18\framework\web\helpers\CHtml.php(1994): CHtml::resolveValue()
+#3 C:\yii-1.1.18\framework\web\widgets\CActiveForm.php(914): CHtml::activeDropDownList()
+#4 E:\testing\protected\views\users\_form.php(43): CActiveForm->dropDownList()
+#5 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#6 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#7 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#8 E:\testing\protected\views\users\create.php(5): CController->renderPartial()
+#9 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#10 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#11 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#12 C:\yii-1.1.18\framework\web\CController.php(785): CController->renderPartial()
+#13 E:\testing\protected\controllers\UsersController.php(77): CController->render()
+#14 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): UsersController->actionCreate()
+#15 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#16 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#17 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#18 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#19 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#20 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#21 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#22 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#23 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#24 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#25 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#26 E:\testing\index.php(13): CApplication->run()
+#27 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:12:03 [warning] [application] Failed to set unsafe attribute "role_id" of "Users".
+in E:\testing\protected\controllers\UsersController.php (95)
+in E:\testing\index.php (13)
+2025/08/28 08:16:27 [warning] [application] Failed to set unsafe attribute "role_id" of "Users".
+in E:\testing\protected\controllers\UsersController.php (95)
+in E:\testing\index.php (13)
+2025/08/28 08:17:44 [warning] [application] Failed to set unsafe attribute "role_id" of "Users".
+in E:\testing\protected\controllers\UsersController.php (95)
+in E:\testing\index.php (13)
+2025/08/28 08:20:59 [warning] [application] Failed to set unsafe attribute "role_id" of "Users".
+in E:\testing\protected\controllers\UsersController.php (96)
+in E:\testing\index.php (13)
+2025/08/28 08:30:17 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/admin
+---
+2025/08/28 08:30:24 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/update&id=1
+HTTP_REFERER=http://localhost:8080/index.php?r=users/admin
+---
+2025/08/28 08:30:25 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/admin
+HTTP_REFERER=http://localhost:8080/index.php?r=users/view&id=1
+---
+2025/08/28 08:30:39 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=categories/admin
+HTTP_REFERER=http://localhost:8080/index.php?r=general/listdata
+---
+2025/08/28 08:30:43 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=categories/create
+HTTP_REFERER=http://localhost:8080/index.php?r=general/listdata
+---
+2025/08/28 08:33:55 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=brands/admin
+HTTP_REFERER=http://localhost:8080/index.php?r=general/listdata
+---
+2025/08/28 08:35:25 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=brands/admin
+---
+2025/08/28 08:35:27 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=brands/admin
+---
+2025/08/28 08:35:31 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=brands/admin
+---
+2025/08/28 08:35:36 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+HTTP_REFERER=http://localhost:8080/index.php?r=general/listdata
+---
+2025/08/28 08:37:23 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:37:59 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:38:42 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:38:44 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:38:58 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:40:12 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:40:14 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:40:16 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:40:50 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:40:53 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/index.php?r=users/create
+---
+2025/08/28 08:45:05 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/roles/create
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 08:50:33 [error] [exception.CHttpException.400] CHttpException: Missing slug parameter. in E:\testing\protected\components\Controller.php:31
+Stack trace:
+#0 E:\testing\protected\controllers\UsersController.php(36): Controller->canAccessSlug()
+#1 C:\yii-1.1.18\framework\base\CComponent.php(624): UsersController->checkUserAccess()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#5 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#6 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#7 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#8 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#9 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#10 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#13 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#14 E:\testing\index.php(13): CApplication->run()
+#15 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 08:55:05 [error] [exception.CHttpException.400] CHttpException: Missing slug parameter. in E:\testing\protected\components\Controller.php:35
+Stack trace:
+#0 E:\testing\protected\controllers\UsersController.php(36): Controller->canAccessSlug()
+#1 C:\yii-1.1.18\framework\base\CComponent.php(624): UsersController->checkUserAccess()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#5 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#6 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#7 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#8 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#9 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#10 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#13 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#14 E:\testing\index.php(13): CApplication->run()
+#15 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:02:59 [error] [php] include(Role.php): failed to open stream: No such file or directory (C:\yii-1.1.18\framework\YiiBase.php:432)
+Stack trace:
+#0 E:\testing\protected\components\Controller.php(44): spl_autoload_call()
+#1 E:\testing\protected\components\Controller.php(33): UsersController->userHasAccess()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): UsersController->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CAccessRule->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CAccessControlFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): UsersController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): UsersController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): UsersController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CWebApplication->run()
+REQUEST_URI=/users/create
+in E:\testing\protected\components\Controller.php (44)
+in E:\testing\protected\components\Controller.php (33)
+in E:\testing\index.php (13)
+2025/08/28 09:03:35 [error] [exception.CDbException] CDbException: Table "roles" does not have a column named "user_id". in C:\yii-1.1.18\framework\db\schema\CDbCommandBuilder.php:697
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(1543): CDbCommandBuilder->createColumnCriteria()
+#1 E:\testing\protected\models\Roles.php(40): CActiveRecord->findAllByAttributes()
+#2 E:\testing\protected\components\Controller.php(44): Roles->getRolesByUserId()
+#3 E:\testing\protected\components\Controller.php(33): Controller->userHasAccess()
+#4 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#6 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#7 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#8 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#9 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#10 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#11 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#12 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#13 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#14 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#15 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#16 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#17 E:\testing\index.php(13): CApplication->run()
+#18 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:09:04 [error] [php] include(User.php): failed to open stream: No such file or directory (C:\yii-1.1.18\framework\YiiBase.php:432)
+Stack trace:
+#0 E:\testing\protected\components\Controller.php(29): spl_autoload_call()
+#1 C:\yii-1.1.18\framework\base\CComponent.php(624): UsersController->checkUserAccess()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CAccessRule->evaluateExpression()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#5 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#6 C:\yii-1.1.18\framework\web\CController.php(1148): CAccessControlFilter->filter()
+#7 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): UsersController->filterAccessControl()
+#8 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#9 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#10 C:\yii-1.1.18\framework\web\CController.php(265): UsersController->runActionWithFilters()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(282): UsersController->run()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#13 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#14 E:\testing\index.php(13): CWebApplication->run()
+REQUEST_URI=/users/create
+in E:\testing\protected\components\Controller.php (29)
+in E:\testing\index.php (13)
+2025/08/28 09:09:25 [error] [system.db.CDbCommand] CDbCommand::fetchColumn() failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug.
+in E:\testing\protected\components\Controller.php (43)
+in E:\testing\index.php (13)
+2025/08/28 09:09:25 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug in C:\yii-1.1.18\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\CDbCommand.php(433): CDbCommand->queryInternal()
+#1 E:\testing\protected\components\Controller.php(43): CDbCommand->queryScalar()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CApplication->run()
+#16 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:10:27 [error] [system.db.CDbCommand] CDbCommand::fetchColumn() failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug.
+in E:\testing\protected\components\Controller.php (43)
+in E:\testing\index.php (13)
+2025/08/28 09:10:27 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug in C:\yii-1.1.18\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\CDbCommand.php(433): CDbCommand->queryInternal()
+#1 E:\testing\protected\components\Controller.php(43): CDbCommand->queryScalar()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CApplication->run()
+#16 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:10:29 [error] [system.db.CDbCommand] CDbCommand::fetchColumn() failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug.
+in E:\testing\protected\components\Controller.php (43)
+in E:\testing\index.php (13)
+2025/08/28 09:10:29 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug in C:\yii-1.1.18\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\CDbCommand.php(433): CDbCommand->queryInternal()
+#1 E:\testing\protected\components\Controller.php(43): CDbCommand->queryScalar()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CApplication->run()
+#16 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:10:36 [error] [system.db.CDbCommand] CDbCommand::fetchColumn() failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug.
+in E:\testing\protected\components\Controller.php (43)
+in E:\testing\index.php (13)
+2025/08/28 09:10:36 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug in C:\yii-1.1.18\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\CDbCommand.php(433): CDbCommand->queryInternal()
+#1 E:\testing\protected\components\Controller.php(43): CDbCommand->queryScalar()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CApplication->run()
+#16 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:10:37 [error] [system.db.CDbCommand] CDbCommand::fetchColumn() failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug.
+in E:\testing\protected\components\Controller.php (43)
+in E:\testing\index.php (13)
+2025/08/28 09:10:37 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug in C:\yii-1.1.18\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\CDbCommand.php(433): CDbCommand->queryInternal()
+#1 E:\testing\protected\components\Controller.php(43): CDbCommand->queryScalar()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CApplication->run()
+#16 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:13:33 [error] [php] include(User.php): failed to open stream: No such file or directory (C:\yii-1.1.18\framework\YiiBase.php:432)
+Stack trace:
+#0 E:\testing\protected\components\Controller.php(29): spl_autoload_call()
+#1 C:\yii-1.1.18\framework\base\CComponent.php(624): UsersController->checkUserAccess()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CAccessRule->evaluateExpression()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#5 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#6 C:\yii-1.1.18\framework\web\CController.php(1148): CAccessControlFilter->filter()
+#7 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): UsersController->filterAccessControl()
+#8 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#9 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#10 C:\yii-1.1.18\framework\web\CController.php(265): UsersController->runActionWithFilters()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(282): UsersController->run()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#13 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#14 E:\testing\index.php(13): CWebApplication->run()
+REQUEST_URI=/users/create
+in E:\testing\protected\components\Controller.php (29)
+in E:\testing\index.php (13)
+2025/08/28 09:13:41 [error] [system.db.CDbCommand] CDbCommand::fetchColumn() failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug.
+in E:\testing\protected\components\Controller.php (44)
+in E:\testing\index.php (13)
+2025/08/28 09:13:41 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug in C:\yii-1.1.18\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\CDbCommand.php(433): CDbCommand->queryInternal()
+#1 E:\testing\protected\components\Controller.php(44): CDbCommand->queryScalar()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CApplication->run()
+#16 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:17:19 [error] [system.db.CDbCommand] CDbCommand::fetchColumn() failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug.
+in E:\testing\protected\components\Controller.php (44)
+in E:\testing\index.php (13)
+2025/08/28 09:17:19 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug in C:\yii-1.1.18\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\CDbCommand.php(433): CDbCommand->queryInternal()
+#1 E:\testing\protected\components\Controller.php(44): CDbCommand->queryScalar()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CApplication->run()
+#16 {main}
+REQUEST_URI=/users/create
+---
+2025/08/28 09:18:06 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/rights/create
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 09:18:43 [error] [system.db.CDbCommand] CDbCommand::fetchColumn() failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug.
+in E:\testing\protected\components\Controller.php (44)
+in E:\testing\index.php (13)
+2025/08/28 09:18:43 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[42S22]: Column not found: 1054 Unknown column '1' in 'field list'. The SQL statement executed was: SELECT `1`
+FROM `rights` `r`
+JOIN `role_rights` `rr` ON rr.right_id = r.id
+WHERE rr.role_id = :roleId AND r.slug = :slug in C:\yii-1.1.18\framework\db\CDbCommand.php:543
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\CDbCommand.php(433): CDbCommand->queryInternal()
+#1 E:\testing\protected\components\Controller.php(44): CDbCommand->queryScalar()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#4 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#5 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#6 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#7 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#8 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#9 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#10 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#11 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#14 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#15 E:\testing\index.php(13): CApplication->run()
+#16 {main}
+REQUEST_URI=/users/admin
+---
+2025/08/28 09:19:34 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:50
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/users/admin
+---
+2025/08/28 09:22:14 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:50
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/users/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 09:22:34 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/postCategory/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 09:22:43 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/postJournal/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 09:23:38 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/postJournal/create
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 09:24:06 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/postJournal/create
+---
+2025/08/28 09:24:07 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php:183
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(145): CAccessControlFilter->accessDenied()
+#1 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#2 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#3 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#5 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#7 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#8 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#9 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#10 E:\testing\index.php(13): CApplication->run()
+#11 {main}
+REQUEST_URI=/postJournal/create
+---
+2025/08/28 09:28:25 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/postJournal/create
+---
+2025/08/28 09:30:23 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/postJournal/create
+---
+2025/08/28 09:30:26 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/postJournal/create
+---
+2025/08/28 09:31:43 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/postJournal/create
+---
+2025/08/28 09:35:35 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/brands/create
+HTTP_REFERER=http://localhost:8080/categories/create
+---
+2025/08/28 09:37:13 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/rights/create
+HTTP_REFERER=http://localhost:8080/categories/create
+---
+2025/08/28 09:37:37 [warning] [application] Failed to set unsafe attribute "password_repeat" of "Users".
+in E:\testing\protected\controllers\SiteController.php (117)
+in E:\testing\index.php (13)
+2025/08/28 09:38:27 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/rights/create
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 09:42:01 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/rights/create
+---
+2025/08/28 09:54:50 [warning] [application] Failed to set unsafe attribute "password_repeat" of "Users".
+in E:\testing\protected\controllers\SiteController.php (117)
+in E:\testing\index.php (13)
+2025/08/28 09:55:06 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/rights/create
+HTTP_REFERER=http://localhost:8080/site/login
+---
+2025/08/28 09:55:13 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/categories/admin
+HTTP_REFERER=http://localhost:8080/general/listdata
+---
+2025/08/28 09:55:16 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/categories/create
+HTTP_REFERER=http://localhost:8080/general/listdata
+---
+2025/08/28 09:55:19 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/brands/create
+HTTP_REFERER=http://localhost:8080/general/listdata
+---
+2025/08/28 10:08:58 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/roles/create
+HTTP_REFERER=http://localhost:8080/rights/46
+---
+2025/08/28 10:10:35 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/users/admin
+HTTP_REFERER=http://localhost:8080/roles/1
+---
+2025/08/28 10:11:00 [error] [system.db.CDbCommand] CDbCommand::execute() failed: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1' for key 'users.role_id'. The SQL statement executed was: UPDATE `users` SET `id`=:yp0, `username`=:yp1, `email`=:yp2, `password_hash`=:yp3, `full_name`=:yp4, `created_at`=:yp5, `updated_at`=:yp6, `role_id`=:yp7 WHERE `users`.`id`=4.
+in E:\testing\protected\controllers\UsersController.php (67)
+in E:\testing\index.php (13)
+2025/08/28 10:11:00 [error] [exception.CDbException] CDbException: CDbCommand failed to execute the SQL statement: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1' for key 'users.role_id'. The SQL statement executed was: UPDATE `users` SET `id`=:yp0, `username`=:yp1, `email`=:yp2, `password_hash`=:yp3, `full_name`=:yp4, `created_at`=:yp5, `updated_at`=:yp6, `role_id`=:yp7 WHERE `users`.`id`=4 in C:\yii-1.1.18\framework\db\CDbCommand.php:358
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(1756): CDbCommand->execute()
+#1 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(1130): CActiveRecord->updateByPk()
+#2 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(811): CActiveRecord->update()
+#3 E:\testing\protected\controllers\UsersController.php(67): CActiveRecord->save()
+#4 [internal function]: UsersController->actionUpdate()
+#5 C:\yii-1.1.18\framework\web\actions\CAction.php(109): ReflectionMethod->invokeArgs()
+#6 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(47): CAction->runWithParamsInternal()
+#7 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#8 C:\yii-1.1.18\framework\web\CController.php(286): CController->runAction()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/users/update/4
+HTTP_REFERER=http://localhost:8080/users/update/4
+---
+2025/08/28 10:13:02 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/categories/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 10:15:06 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/categories/admin
+HTTP_REFERER=http://localhost:8080/categories/9
+---
+2025/08/28 10:15:17 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/rights/admin
+HTTP_REFERER=http://localhost:8080/categories/9
+---
+2025/08/28 10:21:15 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/roles/admin
+HTTP_REFERER=http://localhost:8080/rights/55
+---
+2025/08/28 10:53:49 [error] [exception.Error] Error: Call to undefined method Categories::getStatusOptions() in E:\testing\protected\views\postJournal\_form.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\CBaseController.php(126): require()
+#1 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#2 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#3 E:\testing\protected\views\postJournal\create.php(5): CController->renderPartial()
+#4 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#5 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#6 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#7 C:\yii-1.1.18\framework\web\CController.php(785): CController->renderPartial()
+#8 E:\testing\protected\controllers\PostJournalController.php(76): CController->render()
+#9 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): PostJournalController->actionCreate()
+#10 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#11 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#12 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#13 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#14 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#15 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#16 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#17 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#18 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#19 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#20 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#21 E:\testing\index.php(13): CApplication->run()
+#22 {main}
+REQUEST_URI=/postJournal/create
+---
+2025/08/28 11:04:46 [error] [php] Undefined variable: postCategoryList (E:\testing\protected\views\postJournal\_form.php:36)
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\CController.php(872): PostJournalController->renderFile()
+#1 E:\testing\protected\views\postJournal\update.php(5): PostJournalController->renderPartial()
+#2 C:\yii-1.1.18\framework\web\CBaseController.php(126): require()
+#3 C:\yii-1.1.18\framework\web\CBaseController.php(95): PostJournalController->renderInternal()
+#4 C:\yii-1.1.18\framework\web\CController.php(872): PostJournalController->renderFile()
+#5 C:\yii-1.1.18\framework\web\CController.php(785): PostJournalController->renderPartial()
+#6 E:\testing\protected\controllers\PostJournalController.php(105): PostJournalController->render()
+#7 unknown(0): PostJournalController->actionUpdate()
+#8 C:\yii-1.1.18\framework\web\actions\CAction.php(109): ReflectionMethod->invokeArgs()
+#9 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(47): CInlineAction->runWithParamsInternal()
+#10 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#11 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): PostJournalController->runAction()
+#12 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#13 C:\yii-1.1.18\framework\web\CController.php(1148): CAccessControlFilter->filter()
+#14 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): PostJournalController->filterAccessControl()
+#15 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#16 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#17 C:\yii-1.1.18\framework\web\CController.php(265): PostJournalController->runActionWithFilters()
+#18 C:\yii-1.1.18\framework\web\CWebApplication.php(282): PostJournalController->run()
+#19 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#20 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#21 E:\testing\index.php(13): CWebApplication->run()
+REQUEST_URI=/postJournal/update/2
+in E:\testing\protected\views\postJournal\_form.php (36)
+in E:\testing\protected\views\postJournal\update.php (5)
+in E:\testing\protected\controllers\PostJournalController.php (105)
+2025/08/28 11:05:07 [error] [php] Undefined variable: postCategoryList (E:\testing\protected\views\postJournal\_form.php:36)
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\CController.php(872): PostJournalController->renderFile()
+#1 E:\testing\protected\views\postJournal\update.php(5): PostJournalController->renderPartial()
+#2 C:\yii-1.1.18\framework\web\CBaseController.php(126): require()
+#3 C:\yii-1.1.18\framework\web\CBaseController.php(95): PostJournalController->renderInternal()
+#4 C:\yii-1.1.18\framework\web\CController.php(872): PostJournalController->renderFile()
+#5 C:\yii-1.1.18\framework\web\CController.php(785): PostJournalController->renderPartial()
+#6 E:\testing\protected\controllers\PostJournalController.php(105): PostJournalController->render()
+#7 unknown(0): PostJournalController->actionUpdate()
+#8 C:\yii-1.1.18\framework\web\actions\CAction.php(109): ReflectionMethod->invokeArgs()
+#9 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(47): CInlineAction->runWithParamsInternal()
+#10 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#11 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): PostJournalController->runAction()
+#12 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#13 C:\yii-1.1.18\framework\web\CController.php(1148): CAccessControlFilter->filter()
+#14 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): PostJournalController->filterAccessControl()
+#15 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#16 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#17 C:\yii-1.1.18\framework\web\CController.php(265): PostJournalController->runActionWithFilters()
+#18 C:\yii-1.1.18\framework\web\CWebApplication.php(282): PostJournalController->run()
+#19 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#20 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#21 E:\testing\index.php(13): CWebApplication->run()
+REQUEST_URI=/postJournal/update/2
+in E:\testing\protected\views\postJournal\_form.php (36)
+in E:\testing\protected\views\postJournal\update.php (5)
+in E:\testing\protected\controllers\PostJournalController.php (105)
+2025/08/28 11:05:14 [error] [php] Undefined variable: postCategoryList (E:\testing\protected\views\postJournal\_form.php:36)
+Stack trace:
+#0 C:\yii-1.1.18\framework\web\CController.php(872): PostJournalController->renderFile()
+#1 E:\testing\protected\views\postJournal\update.php(5): PostJournalController->renderPartial()
+#2 C:\yii-1.1.18\framework\web\CBaseController.php(126): require()
+#3 C:\yii-1.1.18\framework\web\CBaseController.php(95): PostJournalController->renderInternal()
+#4 C:\yii-1.1.18\framework\web\CController.php(872): PostJournalController->renderFile()
+#5 C:\yii-1.1.18\framework\web\CController.php(785): PostJournalController->renderPartial()
+#6 E:\testing\protected\controllers\PostJournalController.php(105): PostJournalController->render()
+#7 unknown(0): PostJournalController->actionUpdate()
+#8 C:\yii-1.1.18\framework\web\actions\CAction.php(109): ReflectionMethod->invokeArgs()
+#9 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(47): CInlineAction->runWithParamsInternal()
+#10 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#11 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): PostJournalController->runAction()
+#12 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#13 C:\yii-1.1.18\framework\web\CController.php(1148): CAccessControlFilter->filter()
+#14 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): PostJournalController->filterAccessControl()
+#15 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#16 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#17 C:\yii-1.1.18\framework\web\CController.php(265): PostJournalController->runActionWithFilters()
+#18 C:\yii-1.1.18\framework\web\CWebApplication.php(282): PostJournalController->run()
+#19 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#20 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#21 E:\testing\index.php(13): CWebApplication->run()
+REQUEST_URI=/postJournal/update/1
+in E:\testing\protected\views\postJournal\_form.php (36)
+in E:\testing\protected\views\postJournal\update.php (5)
+in E:\testing\protected\controllers\PostJournalController.php (105)
+2025/08/28 11:28:34 [error] [exception.CException] CException: Property "PostJournal.imageFile" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:173
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(162): CComponent->__set()
+#1 C:\yii-1.1.18\framework\base\CModel.php(472): CActiveRecord->__set()
+#2 C:\yii-1.1.18\framework\base\CComponent.php(152): CModel->setAttributes()
+#3 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(162): CComponent->__set()
+#4 E:\testing\protected\controllers\PostJournalController.php(65): CActiveRecord->__set()
+#5 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): PostJournalController->actionCreate()
+#6 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#8 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#10 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#11 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#12 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#13 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#14 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#15 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#16 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#17 E:\testing\index.php(13): CApplication->run()
+#18 {main}
+REQUEST_URI=/postJournal/create
+HTTP_REFERER=http://localhost:8080/postJournal/create
+---
+2025/08/28 11:31:49 [error] [exception.CException] CException: Property "PostJournal.image" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:173
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(162): CComponent->__set()
+#1 E:\testing\protected\controllers\PostJournalController.php(72): CActiveRecord->__set()
+#2 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): PostJournalController->actionCreate()
+#3 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#4 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#5 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#6 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#7 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#8 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#9 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#10 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#12 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#13 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#14 E:\testing\index.php(13): CApplication->run()
+#15 {main}
+REQUEST_URI=/postJournal/create
+HTTP_REFERER=http://localhost:8080/postJournal/create
+---
+2025/08/28 11:36:38 [error] [exception.CException] CException: Property "PostJournal.image" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(145): CComponent->__get()
+#1 E:\testing\protected\controllers\PostJournalController.php(105): CActiveRecord->__get()
+#2 [internal function]: PostJournalController->actionUpdate()
+#3 C:\yii-1.1.18\framework\web\actions\CAction.php(109): ReflectionMethod->invokeArgs()
+#4 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(47): CAction->runWithParamsInternal()
+#5 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#6 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#7 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#8 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#9 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#10 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#11 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#12 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#14 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#15 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#16 E:\testing\index.php(13): CApplication->run()
+#17 {main}
+REQUEST_URI=/postJournal/update/3
+HTTP_REFERER=http://localhost:8080/postJournal/admin
+---
+2025/08/28 11:37:51 [error] [exception.CException] CException: Property "PostJournal.image" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(145): CComponent->__get()
+#1 E:\testing\protected\controllers\PostJournalController.php(105): CActiveRecord->__get()
+#2 [internal function]: PostJournalController->actionUpdate()
+#3 C:\yii-1.1.18\framework\web\actions\CAction.php(109): ReflectionMethod->invokeArgs()
+#4 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(47): CAction->runWithParamsInternal()
+#5 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#6 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#7 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#8 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#9 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#10 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#11 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#12 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#14 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#15 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#16 E:\testing\index.php(13): CApplication->run()
+#17 {main}
+REQUEST_URI=/postJournal/update/3
+---
+2025/08/28 11:37:53 [error] [exception.CException] CException: Property "PostJournal.image" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(145): CComponent->__get()
+#1 E:\testing\protected\controllers\PostJournalController.php(105): CActiveRecord->__get()
+#2 [internal function]: PostJournalController->actionUpdate()
+#3 C:\yii-1.1.18\framework\web\actions\CAction.php(109): ReflectionMethod->invokeArgs()
+#4 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(47): CAction->runWithParamsInternal()
+#5 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#6 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#7 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#8 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#9 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#10 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#11 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#12 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#13 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#14 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#15 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#16 E:\testing\index.php(13): CApplication->run()
+#17 {main}
+REQUEST_URI=/postJournal/update/3
+---
+2025/08/28 11:58:38 [error] [exception.CException] CException: Property "Department.ManagerID" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(145): CComponent->__get()
+#1 C:\yii-1.1.18\framework\web\helpers\CHtml.php(2747): CActiveRecord->__get()
+#2 C:\yii-1.1.18\framework\web\helpers\CHtml.php(2470): CHtml::resolveValue()
+#3 C:\yii-1.1.18\framework\web\helpers\CHtml.php(1540): CHtml::activeInputField()
+#4 C:\yii-1.1.18\framework\web\widgets\CActiveForm.php(792): CHtml::activeTextField()
+#5 E:\testing\protected\views\department\_search.php(26): CActiveForm->textField()
+#6 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#7 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#8 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#9 E:\testing\protected\views\department\admin.php(30): CController->renderPartial()
+#10 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#11 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#12 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#13 C:\yii-1.1.18\framework\web\CController.php(785): CController->renderPartial()
+#14 E:\testing\protected\controllers\DepartmentController.php(138): CController->render()
+#15 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): DepartmentController->actionAdmin()
+#16 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#17 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#18 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#19 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#20 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#21 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#22 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#23 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#24 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#25 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#26 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#27 E:\testing\index.php(13): CApplication->run()
+#28 {main}
+REQUEST_URI=/department/admin
+HTTP_REFERER=http://localhost:8080/employee/create
+---
+2025/08/28 11:59:07 [error] [exception.CException] CException: Property "Department.ManagerID" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(145): CComponent->__get()
+#1 C:\yii-1.1.18\framework\web\helpers\CHtml.php(2747): CActiveRecord->__get()
+#2 C:\yii-1.1.18\framework\web\helpers\CHtml.php(2470): CHtml::resolveValue()
+#3 C:\yii-1.1.18\framework\web\helpers\CHtml.php(1540): CHtml::activeInputField()
+#4 C:\yii-1.1.18\framework\web\widgets\CActiveForm.php(792): CHtml::activeTextField()
+#5 E:\testing\protected\views\department\_search.php(26): CActiveForm->textField()
+#6 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#7 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#8 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#9 E:\testing\protected\views\department\admin.php(30): CController->renderPartial()
+#10 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#11 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#12 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#13 C:\yii-1.1.18\framework\web\CController.php(785): CController->renderPartial()
+#14 E:\testing\protected\controllers\DepartmentController.php(138): CController->render()
+#15 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): DepartmentController->actionAdmin()
+#16 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#17 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#18 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#19 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#20 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#21 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#22 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#23 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#24 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#25 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#26 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#27 E:\testing\index.php(13): CApplication->run()
+#28 {main}
+REQUEST_URI=/department/admin
+---
+2025/08/28 11:59:46 [error] [exception.CException] CException: Property "Department.ManagerID" is not defined. in C:\yii-1.1.18\framework\base\CComponent.php:130
+Stack trace:
+#0 C:\yii-1.1.18\framework\db\ar\CActiveRecord.php(145): CComponent->__get()
+#1 E:\testing\protected\models\Department.php(79): CActiveRecord->__get()
+#2 E:\testing\protected\views\department\admin.php(40): Department->search()
+#3 C:\yii-1.1.18\framework\web\CBaseController.php(126): require('E:\\testing\\prot...')
+#4 C:\yii-1.1.18\framework\web\CBaseController.php(95): CBaseController->renderInternal()
+#5 C:\yii-1.1.18\framework\web\CController.php(872): CBaseController->renderFile()
+#6 C:\yii-1.1.18\framework\web\CController.php(785): CController->renderPartial()
+#7 E:\testing\protected\controllers\DepartmentController.php(138): CController->render()
+#8 C:\yii-1.1.18\framework\web\actions\CInlineAction.php(49): DepartmentController->actionAdmin()
+#9 C:\yii-1.1.18\framework\web\CController.php(308): CInlineAction->runWithParams()
+#10 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(134): CController->runAction()
+#11 C:\yii-1.1.18\framework\web\filters\CFilter.php(40): CFilterChain->run()
+#12 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#13 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#14 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#15 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#16 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#17 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#18 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#19 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#20 E:\testing\index.php(13): CApplication->run()
+#21 {main}
+REQUEST_URI=/department/admin
+---
+2025/08/28 12:01:16 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/categories/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 12:01:19 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/brands/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 12:01:22 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/rights/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 12:01:26 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/roles/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 12:01:29 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/users/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---
+2025/08/28 12:01:41 [error] [exception.CHttpException.403] CHttpException: You are not authorized to perform this action. in E:\testing\protected\components\Controller.php:48
+Stack trace:
+#0 C:\yii-1.1.18\framework\base\CComponent.php(624): Controller->checkUserAccess()
+#1 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(393): CComponent->evaluateExpression()
+#2 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(289): CAccessRule->isExpressionMatched()
+#3 C:\yii-1.1.18\framework\web\auth\CAccessControlFilter.php(138): CAccessRule->isUserAllowed()
+#4 C:\yii-1.1.18\framework\web\filters\CFilter.php(38): CAccessControlFilter->preFilter()
+#5 C:\yii-1.1.18\framework\web\CController.php(1148): CFilter->filter()
+#6 C:\yii-1.1.18\framework\web\filters\CInlineFilter.php(58): CController->filterAccessControl()
+#7 C:\yii-1.1.18\framework\web\filters\CFilterChain.php(131): CInlineFilter->filter()
+#8 C:\yii-1.1.18\framework\web\CController.php(291): CFilterChain->run()
+#9 C:\yii-1.1.18\framework\web\CController.php(265): CController->runActionWithFilters()
+#10 C:\yii-1.1.18\framework\web\CWebApplication.php(282): CController->run()
+#11 C:\yii-1.1.18\framework\web\CWebApplication.php(141): CWebApplication->runController()
+#12 C:\yii-1.1.18\framework\base\CApplication.php(185): CWebApplication->processRequest()
+#13 E:\testing\index.php(13): CApplication->run()
+#14 {main}
+REQUEST_URI=/postJournal/admin
+HTTP_REFERER=http://localhost:8080/general/dashboard
+---

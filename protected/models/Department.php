@@ -6,7 +6,6 @@
  * The followings are the available columns in table 'department':
  * @property integer $DepartmentID
  * @property string $DepartmentName
- * @property integer $ManagerID
  * @property string $Location
  */
 class Department extends CActiveRecord
@@ -28,11 +27,11 @@ class Department extends CActiveRecord
 		// will receive user inputs.
 		return array(
 			array('DepartmentID, DepartmentName', 'required'),
-			array('DepartmentID, ManagerID', 'numerical', 'integerOnly'=>true),
+			array('DepartmentID', 'numerical', 'integerOnly'=>true),
 			array('DepartmentName, Location', 'length', 'max'=>100),
 			// The following rule is used by search().
 			// @todo Please remove those attributes that should not be searched.
-			array('DepartmentID, DepartmentName, ManagerID, Location', 'safe', 'on'=>'search'),
+			array('DepartmentID, DepartmentName, Location', 'safe', 'on'=>'search'),
 		);
 	}
 
@@ -51,7 +50,6 @@ class Department extends CActiveRecord
 		return array(
 			'DepartmentID' => 'Department',
 			'DepartmentName' => 'Department Name',
-			'ManagerID' => 'Manager',
 			'Location' => 'Location',
 		);
 	}
@@ -76,7 +74,6 @@ class Department extends CActiveRecord
 
 		$criteria->compare('DepartmentID',$this->DepartmentID);
 		$criteria->compare('DepartmentName',$this->DepartmentName,true);
-		$criteria->compare('ManagerID',$this->ManagerID);
 		$criteria->compare('Location',$this->Location,true);
 
 		return new CActiveDataProvider($this, array(

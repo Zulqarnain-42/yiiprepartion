@@ -22,11 +22,6 @@
 	</div>
 
 	<div class="row">
-		<?php echo $form->label($model,'ManagerID'); ?>
-		<?php echo $form->textField($model,'ManagerID'); ?>
-	</div>
-
-	<div class="row">
 		<?php echo $form->label($model,'Location'); ?>
 		<?php echo $form->textField($model,'Location',array('size'=>60,'maxlength'=>100)); ?>
 	</div>

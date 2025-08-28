@@ -11,6 +11,7 @@
  * @property string $full_name
  * @property string $created_at
  * @property string $updated_at
+ * @property integer $role_id
  */
 class Users extends CActiveRecord
 {
@@ -33,15 +34,21 @@ class Users extends CActiveRecord
 		// NOTE: you should only define rules for those attributes that
 		// will receive user inputs.
 		return array(
-			array('username, email, password', 'required'),
-			array('username', 'length', 'max'=>50),
-			array('email, full_name', 'length', 'max'=>100),
-			array('password', 'length', 'max'=>255),
-			// The following rule is used by search().
-			// @todo Please remove those attributes that should not be searched.
-			array('password_repeat', 'compare', 'compareAttribute'=>'password', 'message'=>"Passwords don't match"),
-			array('id, username, email, password, full_name', 'safe', 'on'=>'search'),
-		);
+        	// Required only on create
+        	array('username, email, password, password_repeat', 'required', 'on' => 'create'),
+        	array('username, email', 'required', 'on' => 'update'),
+        	// Always apply these
+        	array('username', 'length', 'max'=>50),
+        	array('email, full_name', 'length', 'max'=>100),
+        	array('password', 'length', 'max'=>255),
+			array('role_id', 'safe'),
+
+        	// Compare passwords only on create
+        	array('password_repeat', 'compare', 'compareAttribute'=>'password', 'message'=>"Passwords don't match", 'on' => 'create'),
+
+        	// Safe for search
+        	array('id, username, email, password, full_name, role_id', 'safe', 'on'=>'search'),
+    	);
 	}
 
 	/**
@@ -68,6 +75,7 @@ class Users extends CActiveRecord
 			'password_hash' => 'Password',
 			'full_name' => 'Full Name',
 			'password_repeat' => 'Confirm Password',
+			'role_id' => 'Role',
 		);
 	}
 
@@ -94,6 +102,7 @@ class Users extends CActiveRecord
 		$criteria->compare('email',$this->email,true);
 		$criteria->compare('password_hash',$this->password_hash,true);
 		$criteria->compare('full_name',$this->full_name,true);
+		$criteria->compare('role_id',$this->role_id);
 
 		return new CActiveDataProvider($this, array(
 			'criteria'=>$criteria,

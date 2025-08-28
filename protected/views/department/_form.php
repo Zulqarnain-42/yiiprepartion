@@ -32,12 +32,6 @@
 	</div>
 
 	<div class="row">
-		<?php echo $form->labelEx($model,'ManagerID'); ?>
-		<?php echo $form->textField($model,'ManagerID'); ?>
-		<?php echo $form->error($model,'ManagerID'); ?>
-	</div>
-
-	<div class="row">
 		<?php echo $form->labelEx($model,'Location'); ?>
 		<?php echo $form->textField($model,'Location',array('size'=>60,'maxlength'=>100)); ?>
 		<?php echo $form->error($model,'Location'); ?>

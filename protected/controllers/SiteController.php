@@ -39,14 +39,23 @@ class SiteController extends Controller
 	 */
 	public function actionError()
 	{
-		if($error=Yii::app()->errorHandler->error)
-		{
-			if(Yii::app()->request->isAjaxRequest)
-				echo $error['message'];
-			else
-				$this->render('error', $error);
-		}
+    	if($error = Yii::app()->errorHandler->error)
+    	{
+        	if(Yii::app()->request->isAjaxRequest)
+            	echo $error['message'];
+        	else
+        	{
+            	if ($error['code'] == 403) {
+                	// Render your custom 403 view
+                	$this->render('error403', $error);
+            	} else {
+                	// Default error page
+                	$this->render('error', $error);
+            	}
+        	}
+    	}
 	}
+
 
 	/**
 	 * Displays the contact page

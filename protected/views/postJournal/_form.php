@@ -13,17 +13,12 @@
 	// There is a call to performAjaxValidation() commented in generated controller code.
 	// See class documentation of CActiveForm for details on this.
 	'enableAjaxValidation'=>false,
+	'htmlOptions' => array('enctype' => 'multipart/form-data'), // important!
 )); ?>
 
 	<p class="note">Fields with <span class="required">*</span> are required.</p>
 
 	<?php echo $form->errorSummary($model); ?>
-
-	<div class="row">
-		<?php echo $form->labelEx($model,'user_id'); ?>
-		<?php echo $form->textField($model,'user_id'); ?>
-		<?php echo $form->error($model,'user_id'); ?>
-	</div>
 
 	<div class="row">
 		<?php echo $form->labelEx($model,'title'); ?>
@@ -38,9 +33,21 @@
 	</div>
 
 	<div class="row">
-		<?php echo $form->labelEx($model,'status'); ?>
-		<?php echo $form->textField($model,'status',array('size'=>9,'maxlength'=>9)); ?>
-		<?php echo $form->error($model,'status'); ?>
+    	<?php echo $form->labelEx($model,'imageFile'); ?>
+    	<?php echo $form->fileField($model, 'imageFile'); ?>
+    	<?php echo $form->error($model,'imageFile'); ?>
+	</div>
+
+	<div class="row">
+    	<?php echo $form->labelEx($model, 'postcategory_id'); ?>
+    	<?php echo $form->dropDownList($model, 'postcategory_id', $postCategoryList, array('prompt' => 'Select Category')); ?>
+    	<?php echo $form->error($model, 'postcategory_id'); ?>
+	</div>
+
+	<div class="row">
+    	<?php echo $form->labelEx($model,'status'); ?>
+    	<?php echo $form->dropDownList($model, 'status', PostJournal::getStatusOptions(), array('prompt' => '-- Select Status --')); ?>
+    	<?php echo $form->error($model,'status'); ?>
 	</div>
 
 	<div class="row buttons">

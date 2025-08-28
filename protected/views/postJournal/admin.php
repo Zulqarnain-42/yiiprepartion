@@ -31,6 +31,10 @@ or <b>=</b>) at the beginning of each of your search values to specify how the c
 )); ?>
 </div><!-- search-form -->
 
+<?php echo CHtml::link('Add New Journal', array('postJournal/create'), array(
+    'class' => 'inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition'
+)); ?>
+
 <?php $this->widget('zii.widgets.grid.CGridView', array(
 	'id'=>'post-journal-grid',
 	'dataProvider'=>$model->search(),

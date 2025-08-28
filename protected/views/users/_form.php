@@ -32,9 +32,29 @@
 	</div>
 
 	<div class="row">
-		<?php echo $form->labelEx($model,'password'); ?>
-		<?php echo $form->textField($model,'password',array('size'=>60,'maxlength'=>255)); ?>
-		<?php echo $form->error($model,'password'); ?>
+		<?php echo $form->labelEx($model,'full_name'); ?>
+		<?php echo $form->textField($model,'full_name',array('size'=>60,'maxlength'=>255)); ?>
+		<?php echo $form->error($model,'full_name'); ?>
+	</div>
+
+	<?php if ($model->isNewRecord): ?>
+		<div class="row">
+			<?php echo $form->labelEx($model, 'password'); ?>
+			<?php echo $form->passwordField($model, 'password', array('size' => 60, 'maxlength' => 255)); ?>
+			<?php echo $form->error($model, 'password'); ?>
+		</div>
+
+		<div class="row">
+			<?php echo $form->labelEx($model, 'confirm_password'); ?>
+			<?php echo $form->passwordField($model, 'confirm_password', array('size' => 60, 'maxlength' => 255)); ?>
+			<?php echo $form->error($model, 'confirm_password'); ?>
+		</div>
+	<?php endif; ?>
+
+	<div class="row">
+    	<?php echo $form->labelEx($model, 'role_id'); ?>
+    	<?php echo $form->dropDownList($model, 'role_id', $roleList, array('prompt' => 'Select Role')); ?>
+    	<?php echo $form->error($model, 'role_id'); ?>
 	</div>
 
 	<div class="row buttons">

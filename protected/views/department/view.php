@@ -7,7 +7,6 @@
 	'attributes'=>array(
 		'DepartmentID',
 		'DepartmentName',
-		'ManagerID',
 		'Location',
 	),
 )); ?>

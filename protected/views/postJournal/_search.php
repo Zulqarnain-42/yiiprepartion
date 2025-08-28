@@ -12,11 +12,6 @@
 )); ?>
 
 	<div class="row">
-		<?php echo $form->label($model,'id'); ?>
-		<?php echo $form->textField($model,'id'); ?>
-	</div>
-
-	<div class="row">
 		<?php echo $form->label($model,'user_id'); ?>
 		<?php echo $form->textField($model,'user_id'); ?>
 	</div>
@@ -32,8 +27,9 @@
 	</div>
 
 	<div class="row">
-		<?php echo $form->label($model,'status'); ?>
-		<?php echo $form->textField($model,'status',array('size'=>9,'maxlength'=>9)); ?>
+    	<?php echo $form->labelEx($model,'status'); ?>
+    	<?php echo $form->dropDownList($model, 'status', PostJournal::getStatusOptions(), array('prompt' => '-- Select Status --')); ?>
+    	<?php echo $form->error($model,'status'); ?>
 	</div>
 
 	<div class="row buttons">

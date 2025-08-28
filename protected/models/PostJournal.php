@@ -11,9 +11,13 @@
  * @property string $status
  * @property string $created_at
  * @property string $updated_at
+ * @property integer $postcategory_id
+ * @property string $post_image
  */
 class PostJournal extends CActiveRecord
 {
+	public $imageFile;
+
 	/**
 	 * @return string the associated database table name
 	 */
@@ -30,14 +34,15 @@ class PostJournal extends CActiveRecord
 		// NOTE: you should only define rules for those attributes that
 		// will receive user inputs.
 		return array(
-			array('user_id, title, content', 'required'),
+			array('title, content', 'required'),
 			array('user_id', 'numerical', 'integerOnly'=>true),
 			array('title', 'length', 'max'=>255),
 			array('status', 'length', 'max'=>9),
-			array('created_at, updated_at', 'safe'),
+			array('created_at, updated_at, postcategory_id', 'safe'),
 			// The following rule is used by search().
 			// @todo Please remove those attributes that should not be searched.
-			array('id, user_id, title, content, status, created_at, updated_at', 'safe', 'on'=>'search'),
+			array('imageFile', 'file', 'types'=>'jpg, jpeg, png, gif', 'allowEmpty'=>true),
+			array('id, user_id, title, content, status, created_at, updated_at, postcategory_id', 'safe', 'on'=>'search'),
 		);
 	}
 
@@ -66,6 +71,8 @@ class PostJournal extends CActiveRecord
 			'status' => 'Status',
 			'created_at' => 'Created At',
 			'updated_at' => 'Updated At',
+			'postcategory_id' => 'Post Category',
+			'imageFile' => 'Image',
 		);
 	}
 
@@ -109,5 +116,14 @@ class PostJournal extends CActiveRecord
 	public static function model($className=__CLASS__)
 	{
 		return parent::model($className);
+	}
+
+	public static function getStatusOptions()
+	{
+    	return array(
+        	'draft' => 'Draft',
+        	'archived' => 'Archived',
+			'published' => 'Published'
+    	);
 	}
 }

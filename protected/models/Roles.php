@@ -35,6 +35,12 @@ class Roles extends CActiveRecord
 		);
 	}
 
+	public function getRolesByUserId($userId)
+	{
+    	return $this->with('users')->findAllByAttributes(['user_id' => $userId]);
+	}
+
+
 	/**
 	 * @return array relational rules.
 	 */
@@ -44,7 +50,7 @@ class Roles extends CActiveRecord
 		// class name for the relations automatically generated below.
 		return array(
 			'rights' => array(self::MANY_MANY, 'Right', 'role_rights(role_id, right_id)'),
-			'user' => array(self::HAS_ONE, 'User', 'role_id'),
+        	'users' => [self::HAS_MANY, 'User', 'role_id'],
 		);
 	}
 

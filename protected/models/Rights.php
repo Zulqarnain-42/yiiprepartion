@@ -49,6 +49,12 @@ class Rights extends CActiveRecord
 		);
 	}
 
+	public function getPermissionsByRoleId($roleId)
+	{
+    	return $this->with('roles')->findAllByAttributes(['role_id' => $roleId]);
+	}
+
+
 	/**
 	 * @return array customized attribute labels (name=>label)
 	 */
