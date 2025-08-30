@@ -27,18 +27,38 @@
 	</div><!-- header -->
 
 	<div id="mainmenu">
-		<?php $this->widget('zii.widgets.CMenu',array(
-			'items'=>array(
-				array('label'=>'Home', 'url'=>array('/site/index')),
-				array('label'=>'About', 'url'=>array('/site/page', 'view'=>'about')),
-				array('label'=>'Contact', 'url'=>array('/site/contact')),
-				array('label'=>'Login', 'url'=>array('/site/login'), 'visible'=>Yii::app()->user->isGuest),
-				array('label'=>'Register', 'url'=>array('/site/register'), 'visible'=>Yii::app()->user->isGuest),
-				array('label'=>'Dashboard', 'url'=>array('/general/dashboard'), 'visible'=>!Yii::app()->user->isGuest),
-				array('label'=>'Logout ('.Yii::app()->user->name.')', 'url'=>array('/site/logout'), 'visible'=>!Yii::app()->user->isGuest)
-			),
-		)); ?>
+		<?php
+			$route = Yii::app()->controller->route;  // current controller/action
+			$params = $_GET;
+			unset($params['lang']); // remove old lang param if any
+
+			// Build URLs for language switcher preserving other GET params
+			$params_en = array_merge(['lang' => 'en'], $params);
+			$params_ar = array_merge(['lang' => 'ar'], $params);
+
+			$this->widget('zii.widgets.CMenu', array(
+    			'items' => array(
+        			array('label' => Yii::t('app', 'Home'), 'url' => array('/site/index')),
+        			array('label' => Yii::t('app', 'About'), 'url' => array('/site/page', 'view' => 'about')),
+        			array('label' => Yii::t('app', 'Contact'), 'url' => array('/site/contact')),
+        			array('label' => Yii::t('app', 'Blogs'), 'url' => array('/site/blogs')),
+					
+        			array('label' => Yii::t('app', 'Login'), 'url' => array('/site/login'), 'visible' => Yii::app()->user->isGuest),
+        			array('label' => Yii::t('app', 'Register'), 'url' => array('/site/register'), 'visible' => Yii::app()->user->isGuest),
+        			array('label' => Yii::t('app', 'Dashboard'), 'url' => array('/general/dashboard'), 'visible' => !Yii::app()->user->isGuest),
+        			array('label' => Yii::t('app', 'Logout') . ' (' . Yii::app()->user->name . ')', 'url' => array('/site/logout'), 'visible' => !Yii::app()->user->isGuest),
+
+        			// Language switcher menu items
+        			array('label' => 'English', 'url' => array($route) + $params_en),
+        			array('label' => 'العربية', 'url' => array($route) + $params_ar),
+    			),
+			));
+		?>
+
+		
 	</div><!-- mainmenu -->
+	
+
 	<?php if(isset($this->breadcrumbs)):?>
 		<?php $this->widget('zii.widgets.CBreadcrumbs', array(
 			'links'=>$this->breadcrumbs,

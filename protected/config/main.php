@@ -56,9 +56,30 @@ return array(
 
 		'errorHandler'=>array(
 			// use 'site/error' action to display errors
-			// 'errorAction'=>YII_DEBUG ? null : 'site/error',
-			'errorAction'=>'site/error',
+			'errorAction'=>YII_DEBUG ? null : 'site/error',
+			// 'errorAction'=>'site/error',
 		),
+
+		'request' => array(
+        	'enableCsrfValidation' => true, // ✅ Enable CSRF
+        	'enableCookieValidation' => true, // optional but recommended
+    	),
+
+		'mail' => array(
+    		'class' => 'ext.yii-mail.YiiMail',
+    		'transportType' => 'smtp', // can be 'php' or 'smtp'
+    		'transportOptions' => array(
+        		'host' => 'sandbox.smtp.mailtrap.io',
+        		'username' => 'bd3ad7c3553ec7',
+        		'password' => '071a963cc83e5c',
+        		'port' => '587',
+        		'encryption'=>'tls', // or 'ssl'
+    		),
+    		'viewPath' => 'application.views.mail', // Email templates
+    		'logging' => true,
+    		'dryRun' => false,
+		),
+
 
 		'log'=>array(
 			'class'=>'CLogRouter',

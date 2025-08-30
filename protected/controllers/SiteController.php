@@ -109,6 +109,31 @@ class SiteController extends Controller
 		$this->render('login',array('model'=>$model));
 	}
 
+	public function actionBlogs() {
+		$listblogs = PostJournal::model()->findAll();
+        $this->render('blogs', array('listblogs' => $listblogs));
+    }
+
+	public function actionView($id){
+		$blog = PostJournal::model()->findByPk($id);
+
+    		if ($blog === null) {
+        		throw new CHttpException(404, 'The requested blog post does not exist.');
+    		}
+
+    		// Create new comment instance for the form
+    		$comment = new Comments();
+
+    		// Fetch comments for this blog post
+    		$comments = Comments::model()->findAllByAttributes(array('blog_id' => $id), array('order' => 'created_at DESC'));
+
+    		$this->render('blog_detail', array(
+        		'blog' => $blog,
+        		'comment' => $comment,
+        		'comments' => $comments,
+    		));
+	}
+
 	
 	public function actionRegister() {
     	$model = new Users;
@@ -118,8 +143,16 @@ class SiteController extends Controller
 
         	// Hash the raw password (assuming form input name is 'password')
         	$model->password_hash = password_hash($model->password, PASSWORD_BCRYPT);
+			$model->role_id = Roles::model()->findByAttributes(['name' => 'User'])->id;
 
-        	if ($model->save()) {
+        	if ($model->validate() && $model->save()) {
+				EmailHelper::sendEmail(
+    				$model->email,
+    				'Welcome to OurApp!',
+    				'welcome',
+    				['user' => $model]
+				);
+
             	Yii::app()->user->setFlash('message', 'Registration successful. You can now log in.');
             	$this->redirect(array('login'));
         	} else {
@@ -129,6 +162,32 @@ class SiteController extends Controller
 
     	$this->render('register', array('model' => $model));
 	}
+
+	public function actionAjaxComment($id)
+	{
+		$comment = new Comments();
+		$comment->blog_id = $id;
+		$comment->attributes = $_POST['Comments'];
+
+		if ($comment->validate() && $comment->save()) {
+			echo CJSON::encode([
+				'success' => true,
+				'data' => [
+					'fullname' => CHtml::encode($comment->fullname),
+					'message' => nl2br(CHtml::encode($comment->message)),
+					'created_at' => date('F j, Y, g:i a', strtotime($comment->created_at)),
+				]
+			]);
+			Yii::app()->end();
+		} else {
+			echo CJSON::encode([
+				'success' => false,
+				'message' => 'Validation failed'
+			]);
+			Yii::app()->end();
+		}
+	}
+
 
 	
 	/**

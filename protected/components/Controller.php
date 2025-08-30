@@ -21,6 +21,27 @@ class Controller extends CController
 	 */
 	public $breadcrumbs=array();
 
+	public function init()
+    {
+        $allowedLanguages = ['en', 'ar'];
+
+        if (isset($_GET['lang']) && in_array($_GET['lang'], $allowedLanguages)) {
+            Yii::app()->language = $_GET['lang'];
+            Yii::app()->session['lang'] = $_GET['lang'];
+        } elseif (isset(Yii::app()->session['lang'])) {
+            Yii::app()->language = Yii::app()->session['lang'];
+        } else {
+            Yii::app()->language = 'en';  // default language
+        }
+
+        // Load RTL CSS for Arabic
+        if (Yii::app()->language === 'ar') {
+            Yii::app()->getClientScript()->registerCssFile(Yii::app()->baseUrl . '/css/rtl.css');
+        }
+
+        parent::init();
+    }
+
 
 	public function checkUserAccess()
 	{

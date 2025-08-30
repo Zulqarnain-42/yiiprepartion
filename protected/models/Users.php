@@ -35,7 +35,7 @@ class Users extends CActiveRecord
 		// will receive user inputs.
 		return array(
         	// Required only on create
-        	array('username, email, password, password_repeat', 'required', 'on' => 'create'),
+        	array('username, email, password, password_repeat', 'required', 'on' => 'create,insert'),
         	array('username, email', 'required', 'on' => 'update'),
         	// Always apply these
         	array('username', 'length', 'max'=>50),
